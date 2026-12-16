@@ -31,7 +31,7 @@ npm install --prefix .\client @earendil-works/pi-coding-agent@1.10.0
 
 ![S4 使用 @ 引用代码文件](evidence/file-reference.png)
 
-复制一张白底蓝圆的小 PNG，在 Windows Pi 中按 `Ctrl+V`。Pi 将剪贴板保存成临时 PNG，并把路径填入编辑器。把这个临时路径用 `pi @<路径>` 作为实际图片发送，再询问圆的主色。直接提交编辑器中的普通路径时，会话里只有路径文本，此时模型猜测了红色。用 `@` 指定附件后，会话记录中出现了图片，模型回答 `Blue`。[原始测试图](evidence/image-input.png)
+复制一张白底蓝圆的小 PNG，在 Windows Pi 中按 `Ctrl+V`。Pi 将剪贴板保存成临时 PNG，并把路径填入编辑器。把这个临时路径用 `pi @<路径>` 作为实际图片发送，再询问圆的主色。直接提交编辑器中的普通路径时，会话里只有路径文本，此时模型猜测了红色。用 `@` 指定附件后，会话记录中出现了 1 个图片块，模型实际回复是 “The main color of the circle is blue (specifically a royal blue or medium blue shade).” [原始测试图](evidence/image-input.png)
 
 ![S5a Pi 粘贴剪贴板并保存 PNG](evidence/clipboard-paste.png)
 
