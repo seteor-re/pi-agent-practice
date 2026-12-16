@@ -1,0 +1,26 @@
+flowchart TB
+  subgraph interface[交互入口]
+    CLI[coding-agent]
+  end
+  subgraph orchestration[运行与编排]
+    AG[agent]
+    EN[env]
+    DU[durable]
+  end
+  subgraph services[模型接入、对象运行时和界面服务]
+    AI[ai]
+    CH[chord]
+    TU[tui]
+    MC[mcp]
+    CO[codemode]
+  end
+  subgraph foundation[基础契约]
+    SC[schema]
+    TE[telemetry]
+  end
+  CLI --> AG & AI & CO & MC & TU
+  AG --> AI & SC
+  EN --> CH & DU
+  DU --> CH & AI & CO & SC & TE
+  AI --> SC & TE
+  CH --> SC & TE
